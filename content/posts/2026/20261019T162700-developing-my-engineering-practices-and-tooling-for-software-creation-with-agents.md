@@ -4,8 +4,6 @@ description: "Coding is solved. But engineering practices aren't. What is Claude
 date: 2026-10-19T16:27:00.000Z
 ---
 
-# Developing my engineering practices and tooling for software creation with agents
-
 ## Introduction
 
 Yeah, coding is solved. But engineering practices aren't. The more codebase, the more engineering we need. How to review a finished part of the work. How to work with Git branches. How to plan the feature, split the job between humans and agents, and work with bugs, issues, and the backlog. Who will gather requirements, and who will prioritize what to do and what not to do?

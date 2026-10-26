@@ -5,7 +5,7 @@ build:
 date: 2026-10-05T12:00:00.000Z
 ---
 
-👨🏻‍💻
+# 👨🏻‍💻
 
 Hey, I am Ilya Kalimulin, I'm a senior machine learning engineer with eight years in industry. PhD in electronic engineering, three years as a research fellow before that, co-founded a startup back then.
 
@@ -16,12 +16,12 @@ For the last three years at EyeQ Imaging I've been on production photo enhanceme
 The common thread in my work is productionising research: taking something that works in a notebook and making it run unattended at volume.
 
 
-🎓
+# 🎓
 
 I completed my Ph.D. degree in 2014 in the edge of microwave engineering and electronic design automation. Once I gave an oral speech at a scientific conference in San Jose (California, USA): [Application of CMA evolution strategy to synthesis of multi-resonance SPICE models up to 20 GHz](https://ieeexplore.ieee.org/document/7347123).
 
 
-🏡
+# 🏡
 
 Currently, my family and I are living in Florianópolis, Brazil (UTC-3). My wife and I have 2 brilliant small kids. Before Brazil, we had the experience of living in India (Goa), European Union (Latvia), and Turkey. Originally we are from Russia.
 
