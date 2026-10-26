@@ -2,6 +2,7 @@
 title: "Twenty Two Shades of Specs"
 description: "Of 22 spec formats, agents need only a few: code as the final spec, RFC → implementation plan for features, tests and golden files for verification, and issue-tracker items for everything else."
 date: 2026-10-23T14:39:00.000Z
+series: ["ai-engineering-practices-specs-tooling-storage"]
 ---
 
 When I began developing a tool for agents, designed to simplify the creation and management of specifications, I conducted research into the various types of specifications that exist. I identified 22 different forms, ranging from "living specs" to "implementation plans." You can find them all in the table below.

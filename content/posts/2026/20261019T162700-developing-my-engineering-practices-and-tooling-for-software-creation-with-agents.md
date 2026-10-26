@@ -2,6 +2,7 @@
 title: "Developing my engineering practices and tooling for software creation with agents"
 description: "Coding is solved. But engineering practices aren't. What is Claude Code missing? Even for small pet projects, I crafted several documents describing my approach and scripts to enforce it."
 date: 2026-10-19T16:27:00.000Z
+series: ["ai-engineering-practices-specs-tooling-storage"]
 ---
 
 ## Introduction

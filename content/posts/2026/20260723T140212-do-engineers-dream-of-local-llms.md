@@ -2,6 +2,7 @@
 title: "Do Engineers Dream of Local LLMs?"
 description: "Yes. I believe every IT engineer will eventually have an AI box with 1024 GB of unified RAM, capable of running an average optimized model locally—enough for everyday work."
 date: 2026-07-23T14:02:12.364Z
+series: ["local-llm"]
 ---
 
 Today’s memory prices are unlikely to last. Even now, a laptop with 128 GB of unified RAM is less expensive than it may seem. Apple has sparked a quiet shift in RAM architecture, with Nvidia and AMD following through products like DGX Spark and Strix Halo.

@@ -85,10 +85,12 @@ menu:
       weight: 3
 #    - identifier: tags
 #      name: "Tags"
+#      pageRef: /tags
 #      weight: 4
-#    - identifier: series
-#      name: "Series"
-#      weight: 5
+    - identifier: series
+      name: "Series"
+      pageRef: /series
+      weight: 5
     - identifier: wasm-demo
       name: "Demo: wasm_simple"
       url: https://ilirium.net/rust_hello_wasm/
