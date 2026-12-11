@@ -2,7 +2,7 @@
 title: "How to review documents your agent writes"
 description: "Diffs work for code, but fall apart for documents an agent rewrites after each round of feedback. Reviewing changes one by one, as separate suggested edits, is a huge step up. Each edit sits on its own card, I accept it, reject it or ask for a rewrite right there, and I always know what changed."
 date: 2026-12-03T12:05:00.000Z
-series: ["planner"]
+series: ["ai-engineering-practices-specs-tooling-storage"]
 ---
 
 How do you review the documents an agent writes for you? I keep running into the same thing: reviewing the changes an agent makes to Markdown documents is hard.
